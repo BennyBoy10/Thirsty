@@ -86,3 +86,4 @@ echo ""
 echo -e "${GREEN}Thirsty backup completed successfully!${RESET}"
 echo ""
 
+
